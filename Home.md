@@ -38,22 +38,22 @@ It is built for extensibility, maintainability, and ease of use for both script 
 
 ## Modules & API Reference
 
-- [Log Module](wiki/Manifold-TemplateLoader-Log)  
+- [Log Module](Manifold-TemplateLoader-Log)  
   Logging utilities, log levels, and file logging.
 
-- [Memory Module](wiki/Manifold-TemplateLoader-Memory)  
+- [Memory Module](Manifold-TemplateLoader-Memory)  
   Memory utilities, instruction analysis, and injection info.
 
-- [Manager Module](wiki/Manifold-TemplateLoader-Manager)  
+- [Manager Module](Manifold-TemplateLoader-Manager)  
   Template discovery, loading, and initialization.
 
-- [Loader Module](wiki/Manifold-TemplateLoader-Loader)  
+- [Loader Module](Manifold-TemplateLoader-Loader)  
   Orchestrates template loading, configuration, and menu integration.
 
-- [Json Module](wiki/Manifold-TemplateLoader-Json)  
+- [Json Module](Manifold-TemplateLoader-Json)  
   JSON encoding/decoding for configuration and data.
 
-- [File Module](wiki/Manifold-TemplateLoader-File)  
+- [File Module](Manifold-TemplateLoader-File)  
   File and directory operations.
 
 ---
