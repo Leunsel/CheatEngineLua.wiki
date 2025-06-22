@@ -7,7 +7,7 @@ This module is a standalone, dependency-free JSON library, supporting both compa
 
 - **Original Author:** Jeffrey Friedl  
 - **Source & Updates:**  
-  [https://github.com/Leunsel/Manifold-TemplateLoader](https://github.com/Leunsel/Manifold-TemplateLoader)  
+  [https://github.com/Leunsel/Manifold-TemplateLoader](https://github.com/Leunsel/CheatEngineLua/blob/main/Manifold-TemplateLoader/Manifold-TemplateLoader-Modules/Manifold-TemplateLoader-Json.lua)  
   [Original JSON.lua Project](http://regex.info/blog/lua/json)
 - **File:**  
   `Manifold-TemplateLoader-Json.lua`  
