@@ -2,8 +2,6 @@
 
 Handles file and directory operations for the Template Loader, including file existence checks, reading, writing, and directory scanning.
 
----
-
 ## Key Functions
 
 | Function | Description |
@@ -15,8 +13,6 @@ Handles file and directory operations for the Template Loader, including file ex
 | `File:ReadFile(path)` | Read the entire contents of a file. Throws error if file cannot be opened. |
 | `File:WriteFile(path, content)` | Write content to a file. Throws error if file cannot be written. |
 | `File:ScanFolder(dir, recursive)` | List all files in a directory. If `recursive` is true, scans subdirectories as well. |
-
----
 
 ## Usage Example
 
@@ -42,8 +38,6 @@ end
 local size = file:Size("C:/test.txt")
 print("File size:", size)
 ```
-
----
 
 ## Notes
 
