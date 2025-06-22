@@ -2,15 +2,29 @@
 
 Provides memory-related utilities for Cheat Engine scripting, including instruction analysis, injection info, process/module data, and configuration for template generation.
 
-## Key Functions
+## Sections
 
-### Instance Management
+- [Instance Management](#instance-management)
+- [Configuration](#configuration)
+- [Date & Time](#date--time)
+- [Architecture & Environment](#architecture--environment)
+- [Hook Data](#hook-data)
+- [Selection & Instruction Data](#selection--instruction-data)
+- [Original Data](#original-data)
+- [Jump Data](#jump-data)
+- [Module and Process Data](#module-and-process-data)
+- [Processed Data](#processed-data)
+- [Finalization](#finalization)
+- [Usage Example](#usage-example)
+- [Notes](#notes)
+
+## Instance Management
 
 | Function | Description |
 |----------|-------------|
 | `Memory:New()` | Create a new memory instance. |
 
-### Configuration
+## Configuration
 
 | Function | Description |
 |----------|-------------|
@@ -20,7 +34,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:SetAppendToHookName(str)` | Set the string to append to hook names. |
 | `Memory:GetConfig()` | Get current configuration values. |
 
-### Date & Time
+## Date & Time
 
 | Function | Description |
 |----------|-------------|
@@ -28,7 +42,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetCurrentTime()` | Get the current time (HH:MM:SS). |
 | `Memory:GetCurrentDateTime()` | Get the current date and time. |
 
-### Architecture & Environment
+## Architecture & Environment
 
 | Function | Description |
 |----------|-------------|
@@ -36,7 +50,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:IsTarget64Bit()` | Check if the target process is 64-bit. |
 | `Memory:Is14ByteJump()` | Check if 14-byte jumps are enabled. |
 
-### Hook Data
+## Hook Data
 
 | Function | Description |
 |----------|-------------|
@@ -45,7 +59,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetHookNames()` | Prompt and format the hook name, returning both. |
 | `Memory:GetAllocStatement(hookName, hookNameParsed)` | Get the alloc statement for the hook. |
 
-### Selection & Instruction Data
+## Selection & Instruction Data
 
 | Function | Description |
 |----------|-------------|
@@ -54,7 +68,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetSelection()` | Get the currently selected address. |
 | `Memory:GetSelectionSize(addr)` | Get the size of the selected instruction. |
 
-### Original Data
+## Original Data
 
 | Function | Description |
 |----------|-------------|
@@ -62,7 +76,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetBytes(startAddr, size)` | Get bytes for a region. |
 | `Memory:GetNopPadding(size, minSize)` | Get NOP padding string for alignment. |
 
-### Jump Data
+## Jump Data
 
 | Function | Description |
 |----------|-------------|
@@ -70,7 +84,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetJumpType()` | Get the jump type (`jmp` or `jmp far`). |
 | `Memory:GetJumpSize(addr, minSize)` | Get the jump size for an address. |
 
-### Module and Process Data
+## Module and Process Data
 
 | Function | Description |
 |----------|-------------|
@@ -81,7 +95,7 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetModuleBase(addr)` | Get the base address of a module. |
 | `Memory:GetModuleBaseStr()` | Get the module base as a formatted string. |
 
-### Processed Data
+## Processed Data
 
 | Function | Description |
 |----------|-------------|
@@ -91,13 +105,11 @@ Provides memory-related utilities for Cheat Engine scripting, including instruct
 | `Memory:GetInjectionInfo(addr, lines, removeSpaces)` | Get formatted injection info as a table. |
 | `Memory:GetInjectionInfoStr(addr)` | Get formatted injection info as a string. |
 
-### Finalization
+## Finalization
 
 | Function | Description |
 |----------|-------------|
 | `Memory:GetMemoryInfo()` | Get a table with all relevant memory info for template use. |
-
----
 
 ## Usage Example
 
