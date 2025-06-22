@@ -2,8 +2,6 @@
 
 Provides memory-related utilities for Cheat Engine scripting, including instruction analysis, injection info, process/module data, and configuration for template generation.
 
----
-
 ## Key Functions
 
 ### Instance Management
@@ -110,8 +108,6 @@ mem:SetInjInfoLineCount(5)
 local info = mem:GetMemoryInfo()
 print(info.Process, info.Module, info.Address)
 ```
-
----
 
 ## Notes
 
