@@ -2,8 +2,6 @@
 
 Orchestrates template loading, configuration, menu integration, template compilation, and runtime environment setup for the Manifold Template Loader system.
 
----
-
 ## Sections
 
 - [Configuration Management](#configuration-management)
@@ -13,8 +11,6 @@ Orchestrates template loading, configuration, menu integration, template compila
 - [Environment Utilities](#environment-utilities)
 - [Usage Example](#usage-example)
 - [Notes](#notes)
-
----
 
 ## Configuration Management
 
@@ -26,8 +22,6 @@ Orchestrates template loading, configuration, menu integration, template compila
 | `Loader:ApplyLoggerConfig()` | Apply logger settings from configuration. |
 | `Loader:ApplyInjectionInfoConfig()` | Apply injection info settings from configuration. |
 
----
-
 ## Template Management
 
 | Function | Description |
@@ -38,8 +32,6 @@ Orchestrates template loading, configuration, menu integration, template compila
 | `Loader:UnloadTemplates()` | Unregister all templates. |
 | `Loader:ReloadTemplates()` | Reload all templates from disk. |
 | `Loader:ReloadDependencies()` | Reload all core modules and dependencies. |
-
----
 
 ## Template Compilation
 
@@ -54,8 +46,6 @@ Orchestrates template loading, configuration, menu integration, template compila
 | `Loader:ApplyCompiledTemplate(compiledTemplate, script)` | Insert compiled template into the script editor. |
 | `Loader:GenerateTemplateScript(template, script, sender)` | Generate and apply a script from a template (alias for `GetTemplateScript`). |
 
----
-
 ## Menu Integration
 
 | Function | Description |
@@ -65,16 +55,12 @@ Orchestrates template loading, configuration, menu integration, template compila
 | `Loader:SetupMenu(form)` | Add the Template Loader menu to the Cheat Engine form. |
 | `Loader:AttachMenuToForm()` | Attach the Template Loader menu to the Auto Assembler form at runtime. |
 
----
-
 ## Environment Utilities
 
 | Function | Description |
 |----------|-------------|
 | `Loader:New()` | Create a new loader instance and load configuration. |
 | `Loader:GetEnvironment()` | Get the runtime environment table for template execution. |
-
----
 
 ## Usage Example
 
@@ -84,8 +70,6 @@ local loader = Loader:New()
 loader:LoadTemplates()
 loader:AttachMenuToForm()
 ```
-
----
 
 ## Notes
 
