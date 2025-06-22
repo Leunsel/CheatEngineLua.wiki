@@ -2,8 +2,6 @@
 
 Manages template discovery, loading, initialization, and file operations for templates and their settings/scripts.
 
----
-
 ## Key Functions
 
 | Function | Description |
@@ -19,8 +17,6 @@ Manages template discovery, loading, initialization, and file operations for tem
 | `Manager:LoadFileSafely(templateName, settingsPath, scriptPath)` | Load both settings and script for a template, handling errors. |
 | `Manager:InitTemplate(templateName)` | Initialize a template and return its script content. |
 
----
-
 ## Usage Example
 
 ```lua
@@ -34,8 +30,6 @@ end
 local folder = manager:GetTemplateFolder()
 print("Templates are stored in:", folder)
 ```
-
----
 
 ## Notes
 
