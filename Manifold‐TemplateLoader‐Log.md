@@ -2,7 +2,17 @@
 
 Handles logging for the Template Loader system, supporting multiple log levels, file logging, and formatted output.
 
----
+## Sections
+
+- [Log Levels](#log-levels)
+- [Instance Management](#instance-management)
+- [Log Level Control](#log-level-control)
+- [Logging Methods](#logging-methods)
+- [Formatted Logging](#formatted-logging)
+- [Force Logging](#force-logging)
+- [Utilities](#utilities)
+- [Usage Example](#usage-example)
+- [Notes](#notes)
 
 ## Log Levels
 
@@ -13,28 +23,46 @@ Handles logging for the Template Loader system, supporting multiple log levels, 
 - `ERROR` (4)
 - `CRITICAL` (5)
 
----
-
-## Key Functions
+## Instance Management
 
 | Function | Description |
 |----------|-------------|
 | `Log:New()` | Create a new logger instance (singleton). |
+
+## Log Level Control
+
+| Function | Description |
+|----------|-------------|
 | `Log:GetLogLevel()` | Get the current log level (numeric). |
 | `Log:GetLogLevelName()` | Get the current log level as a string. |
 | `Log:SetLogLevel(level)` | Set the current log level. |
+
+## Logging Methods
+
+| Function | Description |
+|----------|-------------|
 | `Log:Log(level, message)` | Log a message at the specified level. |
-| `Log:ForceLog(level, message)` | Log a message at the specified level, ignoring the current log level. |
 | `Log:Debug(message)` | Log a debug message. |
 | `Log:Info(message)` | Log an info message. |
 | `Log:Warning(message)` | Log a warning message. |
 | `Log:Error(message)` | Log an error message. |
 | `Log:Critical(message)` | Log a critical message. |
+
+## Formatted Logging
+
+| Function | Description |
+|----------|-------------|
 | `Log:DebugF(formatStr, ...)` | Log a formatted debug message. |
 | `Log:InfoF(formatStr, ...)` | Log a formatted info message. |
 | `Log:WarningF(formatStr, ...)` | Log a formatted warning message. |
 | `Log:ErrorF(formatStr, ...)` | Log a formatted error message. |
 | `Log:CriticalF(formatStr, ...)` | Log a formatted critical message. |
+
+## Force Logging
+
+| Function | Description |
+|----------|-------------|
+| `Log:ForceLog(level, message)` | Log a message at the specified level, ignoring the current log level. |
 | `Log:ForceDebug(message)` | Force log a debug message. |
 | `Log:ForceInfo(message)` | Force log an info message. |
 | `Log:ForceWarning(message)` | Force log a warning message. |
@@ -45,10 +73,13 @@ Handles logging for the Template Loader system, supporting multiple log levels, 
 | `Log:ForceWarningF(formatStr, ...)` | Force log a formatted warning message. |
 | `Log:ForceErrorF(formatStr, ...)` | Force log a formatted error message. |
 | `Log:ForceCriticalF(formatStr, ...)` | Force log a formatted critical message. |
+
+## Utilities
+
+| Function | Description |
+|----------|-------------|
 | `Log:Stringify(tbl)` | Convert a table to a string for logging. |
 | `Log:ClearLogFile()` | Clear the log file if file logging is enabled. |
-
----
 
 ## Usage Example
 
@@ -60,8 +91,6 @@ log:Info("This is an info message.")
 log:WarningF("Warning: %s", "Something might be wrong")
 log:ForceError("This error is always shown")
 ```
-
----
 
 ## Notes
 
