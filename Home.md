@@ -26,7 +26,10 @@ It is built for extensibility, maintainability, and ease of use for both script 
    ```
    C:\Program Files\Cheat Engine 7.5\autorun\Manifold-TemplateLoader-Modules\
    ```
-3. **Dependencies:** Ensure [LuaFileSystem (lfs)](https://keplerproject.github.io/luafilesystem/) is available.
+3. **Place** `Manifold-TemplateLoader-Main.lua` inside the Cheat Engine autorun directory root:
+```
+   C:\Program Files\Cheat Engine 7.5\autorun\Manifold-TemplateLoader-Main.lua
+```
 
 ## Modules & API Reference
 
