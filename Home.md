@@ -85,7 +85,7 @@ See [Usage Examples](#usage) and each module's documentation for more details.
 
 ## Logging
 
-Track operations, errors, and debugging info using the [Log Module](Docs/Manifold-TemplateLoader-Log.md).
+Track operations, errors, and debugging info using the [Log Module](Manifold-TemplateLoader-Log.md).
 
 ## Template Management
 
