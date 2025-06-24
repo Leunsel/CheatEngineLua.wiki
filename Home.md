@@ -89,7 +89,7 @@ Track operations, errors, and debugging info using the [Log Module](Manifold-Tem
 
 ## Template Management
 
-Discover, load, and initialize templates using the [Manager Module](Docs/Manifold-TemplateLoader-Manager.md).
+Discover, load, and initialize templates using the [Manager Module](Manifold-TemplateLoader-Manager).
 
 ## Error Handling
 
